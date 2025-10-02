@@ -1,0 +1,832 @@
+[
+    {
+        "id": 1,
+        "name": "Gorno-Altay",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 49.071011007961765,
+        "bbox_max_lat": 52.66779339596449,
+        "bbox_min_lon": 84.00492964930893,
+        "bbox_max_lon": 89.86917116950987
+    },
+    {
+        "id": 2,
+        "name": "Pskov",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 55.577769874597124,
+        "bbox_max_lat": 59.01438254539042,
+        "bbox_min_lon": 27.32802658151516,
+        "bbox_max_lon": 31.51056276760833
+    },
+    {
+        "id": 3,
+        "name": "Krasnodar",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 43.388989564308105,
+        "bbox_max_lat": 46.86295474841363,
+        "bbox_min_lon": 36.577321810216546,
+        "bbox_max_lon": 41.72937055899096
+    },
+    {
+        "id": 4,
+        "name": "Karachay-Cherkess",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 43.180569437011584,
+        "bbox_max_lat": 44.49475200221691,
+        "bbox_min_lon": 40.68996558364921,
+        "bbox_max_lon": 42.68321415853874
+    },
+    {
+        "id": 5,
+        "name": "Kabardin-Balkar",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 42.886882464303085,
+        "bbox_max_lat": 43.998554848002215,
+        "bbox_min_lon": 42.36256006335276,
+        "bbox_max_lon": 44.43370162758398
+    },
+    {
+        "id": 6,
+        "name": "North Ossetia",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 42.55220990038914,
+        "bbox_max_lat": 43.83076152771671,
+        "bbox_min_lon": 43.386178339547484,
+        "bbox_max_lon": 44.94436811077301
+    },
+    {
+        "id": 7,
+        "name": "Ingush",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 42.609648418626115,
+        "bbox_max_lat": 43.61984437901874,
+        "bbox_min_lon": 44.497470363739886,
+        "bbox_max_lon": 45.18021933454641
+    },
+    {
+        "id": 8,
+        "name": "Chechnya",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 42.470646750224574,
+        "bbox_max_lat": 44.01519475281941,
+        "bbox_min_lon": 44.83853482332238,
+        "bbox_max_lon": 46.67552861171731
+    },
+    {
+        "id": 9,
+        "name": "Dagestan",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 41.1926805504837,
+        "bbox_max_lat": 45.000509345515454,
+        "bbox_min_lon": 45.10497846947331,
+        "bbox_max_lon": 48.57894941551859
+    },
+    {
+        "id": 10,
+        "name": "Murmansk",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 66.05499913279523,
+        "bbox_max_lat": 80.17487213397328,
+        "bbox_min_lon": 28.410234399003794,
+        "bbox_max_lon": 41.39039146104198
+    },
+    {
+        "id": 11,
+        "name": "Karelia",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 60.698314062995784,
+        "bbox_max_lat": 66.68414709346627,
+        "bbox_min_lon": 29.277058684461046,
+        "bbox_max_lon": 37.942418241944715
+    },
+    {
+        "id": 12,
+        "name": "Leningrad",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 58.440309063385506,
+        "bbox_max_lat": 61.32101185043548,
+        "bbox_min_lon": 26.944509309744365,
+        "bbox_max_lon": 35.69180627887981
+    },
+    {
+        "id": 13,
+        "name": "Kaliningrad",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 54.34293732772831,
+        "bbox_max_lat": 55.289959616730776,
+        "bbox_min_lon": 19.609548372389533,
+        "bbox_max_lon": 22.848351683754576
+    },
+    {
+        "id": 14,
+        "name": "Smolensk",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 53.41438859648076,
+        "bbox_max_lat": 56.0745103659971,
+        "bbox_min_lon": 30.76264894929685,
+        "bbox_max_lon": 35.39849083814736
+    },
+    {
+        "id": 15,
+        "name": "Bryansk",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 51.826811269897156,
+        "bbox_max_lat": 54.03272298580197,
+        "bbox_min_lon": 31.247063830514975,
+        "bbox_max_lon": 35.31394822130324
+    },
+    {
+        "id": 16,
+        "name": "Kursk",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 50.905730301876915,
+        "bbox_max_lat": 52.43297557861052,
+        "bbox_min_lon": 34.079500781352394,
+        "bbox_max_lon": 38.505071238716866
+    },
+    {
+        "id": 17,
+        "name": "Belgorod",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 49.803472668228395,
+        "bbox_max_lat": 51.42156436698218,
+        "bbox_min_lon": 35.28221804934102,
+        "bbox_max_lon": 39.27236290936343
+    },
+    {
+        "id": 18,
+        "name": "Voronezh",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 49.54147320529632,
+        "bbox_max_lat": 52.10501109908306,
+        "bbox_min_lon": 38.1392021176301,
+        "bbox_max_lon": 42.90542280727617
+    },
+    {
+        "id": 19,
+        "name": "Rostov",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 45.946808198677836,
+        "bbox_max_lat": 50.2263402395476,
+        "bbox_min_lon": 38.18870731984712,
+        "bbox_max_lon": 44.334379499012904
+    },
+    {
+        "id": 20,
+        "name": "Buryat",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 49.967352981303364,
+        "bbox_max_lat": 57.24348298571466,
+        "bbox_min_lon": 98.62915327256434,
+        "bbox_max_lon": 116.92746797228207
+    },
+    {
+        "id": 21,
+        "name": "Tuva",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 49.72554459737981,
+        "bbox_max_lat": 53.72907232637739,
+        "bbox_min_lon": 88.73570033065168,
+        "bbox_max_lon": 99.2497871574654
+    },
+    {
+        "id": 22,
+        "name": "Chita",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 49.13452139867834,
+        "bbox_max_lat": 58.40780464718644,
+        "bbox_min_lon": 107.7446042210393,
+        "bbox_max_lon": 122.13913940185999
+    },
+    {
+        "id": 23,
+        "name": "Amur",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 48.85418005780696,
+        "bbox_max_lat": 57.04065304405877,
+        "bbox_min_lon": 119.66952280909246,
+        "bbox_max_lon": 134.95644494508892
+    },
+    {
+        "id": 24,
+        "name": "Yevrey",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 47.66153649446924,
+        "bbox_max_lat": 49.485507009592844,
+        "bbox_min_lon": 130.52973746999447,
+        "bbox_max_lon": 134.98662405927115
+    },
+    {
+        "id": 25,
+        "name": "Khabarovsk",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 46.62591397592999,
+        "bbox_max_lat": 62.5744237639146,
+        "bbox_min_lon": 130.39165897446128,
+        "bbox_max_lon": 147.15880079160584
+    },
+    {
+        "id": 26,
+        "name": "Primor'ye",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 42.29511132590993,
+        "bbox_max_lat": 48.44500179531087,
+        "bbox_min_lon": 130.38776755905673,
+        "bbox_max_lon": 139.0263761518133
+    },
+    {
+        "id": 27,
+        "name": "Tyumen'",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 55.13198475930914,
+        "bbox_max_lat": 59.989180969536726,
+        "bbox_min_lon": 64.82739221109685,
+        "bbox_max_lon": 75.15947482120217
+    },
+    {
+        "id": 28,
+        "name": "Kurgan",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 54.19352015561774,
+        "bbox_max_lat": 56.84180205211934,
+        "bbox_min_lon": 61.966894972810074,
+        "bbox_max_lon": 68.73423367681656
+    },
+    {
+        "id": 29,
+        "name": "Omsk",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 53.43002143152417,
+        "bbox_max_lat": 58.581024137910376,
+        "bbox_min_lon": 70.38395219019087,
+        "bbox_max_lon": 76.31899053385607
+    },
+    {
+        "id": 30,
+        "name": "Novosibirsk",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 53.3274404449166,
+        "bbox_max_lat": 57.25025253281,
+        "bbox_min_lon": 75.0869210028614,
+        "bbox_max_lon": 85.07938606328882
+    },
+    {
+        "id": 31,
+        "name": "Chelyabinsk",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 51.99261053876551,
+        "bbox_max_lat": 56.37578398435251,
+        "bbox_min_lon": 57.136285434492486,
+        "bbox_max_lon": 63.34035113917787
+    },
+    {
+        "id": 32,
+        "name": "Altay",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 50.63461248738118,
+        "bbox_max_lat": 54.488043901578294,
+        "bbox_min_lon": 77.784656719774,
+        "bbox_max_lon": 87.18747440661991
+    },
+    {
+        "id": 33,
+        "name": "Orenburg",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 50.51447002404165,
+        "bbox_max_lat": 54.37724978056276,
+        "bbox_min_lon": 50.77516360291056,
+        "bbox_max_lon": 61.655408898695434
+    },
+    {
+        "id": 34,
+        "name": "Saratov",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 49.809758703130065,
+        "bbox_max_lat": 52.81011033176535,
+        "bbox_min_lon": 42.47960900493298,
+        "bbox_max_lon": 50.78679408176162
+    },
+    {
+        "id": 35,
+        "name": "Astrakhan'",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 45.447902721473135,
+        "bbox_max_lat": 48.868903648135145,
+        "bbox_min_lon": 44.9841589583446,
+        "bbox_max_lon": 49.30600019876646
+    },
+    {
+        "id": 36,
+        "name": "Volgograd",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 47.44464950360822,
+        "bbox_max_lat": 51.240438549843994,
+        "bbox_min_lon": 41.165787379897125,
+        "bbox_max_lon": 47.43018580429367
+    },
+    {
+        "id": 37,
+        "name": "Maga Buryatdan",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 58.83256234862427,
+        "bbox_max_lat": 66.35938651982106,
+        "bbox_min_lon": 144.71863984233698,
+        "bbox_max_lon": 163.46085516961045
+    },
+    {
+        "id": 38,
+        "name": "Sakhalin",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 43.4022483321882,
+        "bbox_max_lat": 54.42682517089222,
+        "bbox_min_lon": 141.6390080219163,
+        "bbox_max_lon": 156.51099027730717
+    },
+    {
+        "id": 39,
+        "name": "Chukchi Autonomous Okrug",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 61.814642605734,
+        "bbox_max_lat": 70.99264816348195,
+        "bbox_min_lon": 158.2364512436108,
+        "bbox_max_lon": 179.0
+    },
+    {
+        "id": 40,
+        "name": "Yamal-Nenets",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 62.17796218847538,
+        "bbox_max_lat": 73.5790469253034,
+        "bbox_min_lon": 62.01846804788759,
+        "bbox_max_lon": 86.03023236396592
+    },
+    {
+        "id": 41,
+        "name": "Nenets",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 65.8080764744629,
+        "bbox_max_lat": 70.47980375972686,
+        "bbox_min_lon": 43.273672788589124,
+        "bbox_max_lon": 65.65442182490621
+    },
+    {
+        "id": 42,
+        "name": "Sakha (Yakutia)",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 55.465193607790425,
+        "bbox_max_lat": 77.12579989408898,
+        "bbox_min_lon": 105.54015266117138,
+        "bbox_max_lon": 162.84693891871976
+    },
+    {
+        "id": 43,
+        "name": "City of St. Petersburg",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 59.60385563831792,
+        "bbox_max_lat": 60.26601166600865,
+        "bbox_min_lon": 29.41789798313262,
+        "bbox_max_lon": 30.756190230243217
+    },
+    {
+        "id": 44,
+        "name": "Arkhangel'sk",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 60.64596261319141,
+        "bbox_max_lat": 81.85870997627104,
+        "bbox_min_lon": 35.857377519664865,
+        "bbox_max_lon": 69.03394608038576
+    },
+    {
+        "id": 45,
+        "name": "Krasnoyarsk",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 51.78143910696792,
+        "bbox_max_lat": 81.2888043725325,
+        "bbox_min_lon": 76.05144281887338,
+        "bbox_max_lon": 113.89014734555205
+    },
+    {
+        "id": 46,
+        "name": "Kalmyk",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 44.75186810736974,
+        "bbox_max_lat": 48.25907018732412,
+        "bbox_min_lon": 41.64710168537774,
+        "bbox_max_lon": 47.536468950024634
+    },
+    {
+        "id": 47,
+        "name": "Kamchatka",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 50.86391687486022,
+        "bbox_max_lat": 64.93425368860187,
+        "bbox_min_lon": 155.5511771690209,
+        "bbox_max_lon": 174.51237683765876
+    },
+    {
+        "id": 48,
+        "name": "Bashkortostan",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 51.57209785846058,
+        "bbox_max_lat": 56.53840979164376,
+        "bbox_min_lon": 53.14045698267672,
+        "bbox_max_lon": 59.974561729091135
+    },
+    {
+        "id": 49,
+        "name": "Sverdlovsk",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 56.05399486359233,
+        "bbox_max_lat": 61.993270617755236,
+        "bbox_min_lon": 57.218657635723474,
+        "bbox_max_lon": 66.19702440357239
+    },
+    {
+        "id": 50,
+        "name": "Khanty-Mansiy",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 58.58908567202838,
+        "bbox_max_lat": 65.71712595783946,
+        "bbox_min_lon": 59.223186511746995,
+        "bbox_max_lon": 85.9739050314546
+    },
+    {
+        "id": 51,
+        "name": "Lipetsk",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 51.878952521042805,
+        "bbox_max_lat": 53.59238805429914,
+        "bbox_min_lon": 37.71183801699722,
+        "bbox_max_lon": 40.7027665683534
+    },
+    {
+        "id": 52,
+        "name": "Tambov",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 51.59411205506234,
+        "bbox_max_lat": 53.82348509777414,
+        "bbox_min_lon": 39.95108118780444,
+        "bbox_max_lon": 43.237908997320204
+    },
+    {
+        "id": 53,
+        "name": "Tomsk",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 55.68058092545749,
+        "bbox_max_lat": 61.047230111957774,
+        "bbox_min_lon": 75.06914436450629,
+        "bbox_max_lon": 89.39064739046277
+    },
+    {
+        "id": 54,
+        "name": "Tatarstan",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 53.969161026551156,
+        "bbox_max_lat": 56.67610167017946,
+        "bbox_min_lon": 47.241902345742155,
+        "bbox_max_lon": 54.23093306568351
+    },
+    {
+        "id": 55,
+        "name": "Ul'yanovsk",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 52.567075840782095,
+        "bbox_max_lat": 55.0162804231004,
+        "bbox_min_lon": 45.791551548454464,
+        "bbox_max_lon": 50.25711877665185
+    },
+    {
+        "id": 56,
+        "name": "Penza",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 52.31613518211091,
+        "bbox_max_lat": 54.01701333005439,
+        "bbox_min_lon": 42.08748819044065,
+        "bbox_max_lon": 46.98321007579785
+    },
+    {
+        "id": 57,
+        "name": "Kemerovo",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 52.16800464315228,
+        "bbox_max_lat": 56.83296540840002,
+        "bbox_min_lon": 84.4103829254109,
+        "bbox_max_lon": 89.44904176332452
+    },
+    {
+        "id": 58,
+        "name": "Orel",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 51.92659815717315,
+        "bbox_max_lat": 53.64403866942209,
+        "bbox_min_lon": 34.79470337523389,
+        "bbox_max_lon": 38.03843306137354
+    },
+    {
+        "id": 59,
+        "name": "Irkutsk",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 51.13186634207763,
+        "bbox_max_lat": 64.2997190828091,
+        "bbox_min_lon": 95.65310745602453,
+        "bbox_max_lon": 119.13281114662539
+    },
+    {
+        "id": 60,
+        "name": "Khakass",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 51.316351176712345,
+        "bbox_max_lat": 55.44558962273105,
+        "bbox_min_lon": 87.8345667286029,
+        "bbox_max_lon": 91.84641483044543
+    },
+    {
+        "id": 61,
+        "name": "Mordovia",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 53.66135012893791,
+        "bbox_max_lat": 55.17676158307128,
+        "bbox_min_lon": 42.18360642625028,
+        "bbox_max_lon": 46.74250125580162
+    },
+    {
+        "id": 62,
+        "name": "Kaluga",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 53.27054707716431,
+        "bbox_max_lat": 55.31967276057572,
+        "bbox_min_lon": 33.4242443907338,
+        "bbox_max_lon": 37.25904911500334
+    },
+    {
+        "id": 63,
+        "name": "Kostroma",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 57.27634913125689,
+        "bbox_max_lat": 59.632536038171246,
+        "bbox_min_lon": 40.38516317905204,
+        "bbox_max_lon": 47.60436076920257
+    },
+    {
+        "id": 64,
+        "name": "Yaroslavl'",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 56.53830631857852,
+        "bbox_max_lat": 58.95376620330658,
+        "bbox_min_lon": 37.345555404921015,
+        "bbox_max_lon": 41.1639270832023
+    },
+    {
+        "id": 65,
+        "name": "Vladimir",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 55.10891042913795,
+        "bbox_max_lat": 56.824697139507805,
+        "bbox_min_lon": 38.293404570395374,
+        "bbox_max_lon": 42.94790083377609
+    },
+    {
+        "id": 66,
+        "name": "Ryazan'",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 53.33467759133367,
+        "bbox_max_lat": 55.33998160840997,
+        "bbox_min_lon": 38.67188281410591,
+        "bbox_max_lon": 42.6995439016379
+    },
+    {
+        "id": 67,
+        "name": "Ivanovo",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 56.36800676385468,
+        "bbox_max_lat": 57.7498604188693,
+        "bbox_min_lon": 39.385534296287496,
+        "bbox_max_lon": 43.863297135336786
+    },
+    {
+        "id": 68,
+        "name": "Nizhegorod",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 54.471042376544275,
+        "bbox_max_lat": 58.08921947494324,
+        "bbox_min_lon": 41.78166710792577,
+        "bbox_max_lon": 47.768485155602626
+    },
+    {
+        "id": 69,
+        "name": "Tula",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 52.96167710454432,
+        "bbox_max_lat": 54.83830682884127,
+        "bbox_min_lon": 35.91029420005659,
+        "bbox_max_lon": 38.92199672012432
+    },
+    {
+        "id": 70,
+        "name": "Chuvash",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 54.630257516257,
+        "bbox_max_lat": 56.33516636019662,
+        "bbox_min_lon": 45.92012251798283,
+        "bbox_max_lon": 48.41237347981848
+    },
+    {
+        "id": 71,
+        "name": "Vologda",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 58.49022859352836,
+        "bbox_max_lat": 61.5944318485575,
+        "bbox_min_lon": 34.72990119010176,
+        "bbox_max_lon": 47.13668904257753
+    },
+    {
+        "id": 72,
+        "name": "Novgorod",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 56.930633847943305,
+        "bbox_max_lat": 59.432134837715466,
+        "bbox_min_lon": 29.653415194319543,
+        "bbox_max_lon": 36.23740603000671
+    },
+    {
+        "id": 73,
+        "name": "Tver'",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 55.63179842399332,
+        "bbox_max_lat": 58.869481939338236,
+        "bbox_min_lon": 30.78078820570926,
+        "bbox_max_lon": 38.308287376484955
+    },
+    {
+        "id": 74,
+        "name": "Moskovskaya",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 54.24467388831178,
+        "bbox_max_lat": 56.95357813192083,
+        "bbox_min_lon": 35.17132123825961,
+        "bbox_max_lon": 40.20646609945262
+    },
+    {
+        "id": 75,
+        "name": "Moskva",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 54.99082412994379,
+        "bbox_max_lat": 56.0596366680576,
+        "bbox_min_lon": 36.90434207343488,
+        "bbox_max_lon": 37.88854605460134
+    },
+    {
+        "id": 76,
+        "name": "Mariy-El",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 55.828168836118,
+        "bbox_max_lat": 57.33011847018222,
+        "bbox_min_lon": 45.62866740825848,
+        "bbox_max_lon": 50.197587532337174
+    },
+    {
+        "id": 77,
+        "name": "Kirov",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 56.0730117635324,
+        "bbox_max_lat": 61.059115721920676,
+        "bbox_min_lon": 46.30046105601387,
+        "bbox_max_lon": 53.922011400644934
+    },
+    {
+        "id": 78,
+        "name": "Udmurt",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 55.856720099698734,
+        "bbox_max_lat": 58.543817000798015,
+        "bbox_min_lon": 51.11556766447111,
+        "bbox_max_lon": 54.39981162275157
+    },
+    {
+        "id": 79,
+        "name": "Komi",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 59.20837587096589,
+        "bbox_max_lat": 68.43127562769897,
+        "bbox_min_lon": 45.42712933269496,
+        "bbox_max_lon": 66.2095301282836
+    },
+    {
+        "id": 80,
+        "name": "Perm'",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 56.09957344737542,
+        "bbox_max_lat": 61.68217842768638,
+        "bbox_min_lon": 51.77423546593934,
+        "bbox_max_lon": 59.47237022299907
+    },
+    {
+        "id": 81,
+        "name": "Samara",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 51.765137548912,
+        "bbox_max_lat": 54.67635274145671,
+        "bbox_min_lon": 47.945115173599746,
+        "bbox_max_lon": 52.538529952637724
+    },
+    {
+        "id": 82,
+        "name": "Stavropol'",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 43.65211609451105,
+        "bbox_max_lat": 46.24141554541768,
+        "bbox_min_lon": 40.84084597868113,
+        "bbox_max_lon": 45.71734420178532
+    },
+    {
+        "id": 83,
+        "name": "Adygey",
+        "iso_code": null,
+        "area_km2": null,
+        "bbox_min_lat": 43.751231595432714,
+        "bbox_max_lat": 45.19352081815062,
+        "bbox_min_lon": 38.67188273190779,
+        "bbox_max_lon": 40.754132962044174
+    }
+]

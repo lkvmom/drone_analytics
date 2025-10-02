@@ -1,0 +1,80 @@
+/* src/styles/AuthModal.css */
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  position: relative;
+  text-align: center;
+}
+
+.modal-hint {
+  color: #666;
+  margin: 15px 0 25px;
+}
+
+.role-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.role-btn {
+  padding: 16px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  background: #f9f9f9;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s;
+}
+
+.role-btn:hover {
+  border-color: #4CAF50;
+  background: #f0f9f0;
+}
+
+.role-btn.admin {
+  border-color: #2196F3;
+}
+
+.role-btn.admin:hover {
+  background: #f0f7ff;
+}
+
+.role-btn strong {
+  font-size: 18px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.role-btn small {
+  color: #555;
+}
+
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #999;
+}

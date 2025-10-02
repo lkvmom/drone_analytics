@@ -1,0 +1,141 @@
+/* src/styles/Analytics.css */
+
+.analytics {
+  background: #000;
+  color: black;
+  padding: 2rem 1.5rem;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.analytics h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+  color: #ff3b3b;
+  text-shadow: 0 0 8px rgba(255, 60, 60, 0.3);
+}
+
+/* Фильтры */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+  padding: 1.5rem;
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 12px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+}
+
+.filter-group label {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #ff4d4d;
+}
+
+.filter-group input,
+.filter-group select {
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background: #1a1a1a;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+  outline: none;
+  border-color: #ff3b3b;
+  box-shadow: 0 0 0 2px rgba(255, 60, 60, 0.3);
+}
+
+/* Секции контента */
+.map-section,
+.chart-section,
+.table-section {
+  margin-bottom: 3rem;
+  padding: 1.8rem;
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.map-section h3,
+.chart-section h3,
+.table-section h3 {
+  margin-bottom: 1.2rem;
+  color: #ff4d4d;
+  font-size: 1.5rem;
+}
+
+/* Карта */
+.map-section > div {
+  height: 500px;
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Таблица */
+.table-section table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.results {
+  color: white;
+}
+
+.table-section th,
+.table-section td {
+  padding: 0.9rem;
+  text-align: left;
+  border-bottom: 1px solid #333;
+}
+
+.table-section th {
+  color: #ff4d4d;
+  font-weight: 600;
+}
+
+.table-section tr:hover {
+  background: rgba(255, 60, 60, 0.05);
+}
+
+/* Загрузка */
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #ccc;
+  padding: 3rem;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-group {
+    min-width: auto;
+  }
+
+  .map-section > div {
+    height: 400px;
+  }
+}

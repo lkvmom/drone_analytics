@@ -1,0 +1,61 @@
+.report-exporter {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  margin: 20px 0;
+}
+
+.preview {
+  margin-bottom: 20px;
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  background-color: #fafafa;
+  min-height: 200px;
+}
+
+.json-preview {
+  margin: 0;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-size: 14px;
+  color: #333;
+}
+
+.chart-preview p {
+  margin-top: 0;
+  font-weight: 500;
+}
+
+.chart-placeholder {
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f0f0;
+  border-radius: 4px;
+  color: #7f8c8d;
+}
+
+.export-button {
+  width: 100%;
+  padding: 15px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.export-button:hover:not(:disabled) {
+  background-color: #219653;
+}
+
+.export-button:disabled {
+  background-color: #bdc3c7;
+  cursor: not-allowed;
+}

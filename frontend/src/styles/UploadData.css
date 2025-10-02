@@ -1,0 +1,122 @@
+/* === UploadData Component Styles === */
+
+.upload-data {
+  background: linear-gradient(135deg, #2a2a3a, #3a2d3a);
+  border-radius: 16px;
+  padding: 30px;
+  max-width: 600px;
+  margin: 0 auto;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  color: #f5f5f5;
+  text-align: center;
+}
+
+.upload-data h2 {
+  font-size: 1.8em;
+  margin-bottom: 10px;
+  color: #ff6961;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.upload-data p {
+  font-size: 1em;
+  color: #d1d1d1;
+  margin-bottom: 25px;
+}
+
+/* === Кнопки === */
+
+.upload-btn, .reset-btn {
+  background: linear-gradient(135deg, #ff6961, #ff8c80);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1em;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 10px 5px;
+  transition: all 0.3s ease;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgba(255, 105, 97, 0.2);
+}
+
+.upload-btn:hover, .reset-btn:hover {
+  background: linear-gradient(135deg, #ff8c80, #ffa090);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(255, 105, 97, 0.3);
+}
+
+.upload-btn:disabled, .reset-btn:disabled {
+  background: #555;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* === Статус-сообщения === */
+
+.status-message {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: 500;
+  opacity: 0;
+  animation: fadeIn 0.5s ease forwards;
+}
+
+.status-message p {
+  margin: 0;
+  font-size: 1em;
+}
+
+.status-message.uploading {
+  background: rgba(255, 165, 0, 0.15);
+  border: 1px solid rgba(255, 165, 0, 0.3);
+  color: #ffd7a0;
+}
+
+.status-message.success {
+  background: rgba(40, 167, 69, 0.15);
+  border: 1px solid rgba(40, 167, 69, 0.3);
+  color: #71dd8a;
+}
+
+.status-message.error {
+  background: rgba(220, 53, 69, 0.15);
+  border: 1px solid rgba(220, 53, 69, 0.3);
+  color: #f88c8c;
+}
+
+/* === Прогресс-бар === */
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #333;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 10px 0;
+  position: relative;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #ff6961, #ff8c80);
+  border-radius: 6px;
+  transition: width 0.3s ease;
+  max-width: 100%;
+}
+
+.status-message.uploading span {
+  font-size: 0.9em;
+  color: #ffcc80;
+  font-weight: bold;
+}
+
+/* === Анимация появления === */
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
